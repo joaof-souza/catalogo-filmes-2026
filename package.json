@@ -1,0 +1,23 @@
+{
+  "name": "catalogo-filmes-2026",
+  "version": "1.0.0",
+  "description": "catálogo de filmes, utilizando tecnologia html e css",
+  "keywords": [
+    "hyml",
+    "css.",
+    "semantico",
+    "taabela",
+    "filmes",
+    "cinema"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/endereco_do_mru repositorios"
+  },
+  "license": "ISC",
+  "author": "Felix",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
