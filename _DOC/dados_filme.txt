@@ -3,7 +3,7 @@ Cartaz: src/img/galinha-pintadinha.png
 sinopse: A Galinha Pintadinha precisa se aventurar em território perigoso para recuperar seu ovo quando uma cegonha desastrada o troca pelo de um gavião.
 lançamento: 01/10/2026
 atores: Hannah Buttel, Hannah Buttel, Helena Taveira Parzewski
-https://youtu.be/rtDEH6ZB8oo?si=tbdlaiYauqYgic1q
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rtDEH6ZB8oo?si=V2ajtwP4gbdPOOut" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 filme 02

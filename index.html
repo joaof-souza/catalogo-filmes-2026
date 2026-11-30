@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="'description" content="catálogo de filmes, utilizando tecnologia html e css">
-    <title>catálogo de filmes</title>
+    <title>Catálogo de filmes</title>
     <link rel="stylesheet" href="./src/css/main.css">
 </head>
 <body>
@@ -15,7 +15,46 @@
 
     <!-- Conteúdo principal -->
     <main>
-        
+        <table class="tabela-filmes">
+            <caption>Catálogo de filmes</caption>
+
+            <thead>
+                <tr>
+                    <th scope='col'>Cartaz</th>
+                    <th scope='col'>Nome do Filme</th>
+                    <th scope='col'>Sinópse</th>
+                    <th scope='col'>Trailer</th>
+                    <th scope='col'>Atores</th>
+                    <th scope='col'>Data de Lançamento</th>
+                    <th scope='col'>Período em Cartaz</th>
+                    <th scope='col'>Narração da Sinopse</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <figure>
+                            <img src="src/img/galinha-pintadinha.png" alt="Cartaz Galinha Pintadinha: O Filme">
+                        </figure>
+                    </td>
+                    <td>Galinha Pintadinha: O Filme</td>
+                    <td>A Galinha Pintadinha precisa se aventurar em território perigoso para recuperar seu ovo quando uma cegonha desastrada o troca pelo de um gavião.</td>
+                    <td>
+                        <figure>
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/rtDEH6ZB8oo?si=V2ajtwP4gbdPOOut" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </figure>
+                    </td>
+                    <td>Hannah Buttel, Hannah Buttel, Helena Taveira Parzewski</td>
+                    <td>01/10/2026</td>
+                    <td>01/10/2026 - 15/10/2026</td>
+                    <td>
+                        <figure>
+                            <audio src="src/audio/galinha-pintadinha-sinopse.mp3" controls>Sinópse em áudio do filme Galinha Pintadinha: Filme</audio>
+                        </figure>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
     </main>
 
     <!-- Rodapé -->
