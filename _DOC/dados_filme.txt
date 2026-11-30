@@ -1,0 +1,30 @@
+filme 01
+Cartaz: src/img/galinha-pintadinha.png
+sinopse: A Galinha Pintadinha precisa se aventurar em território perigoso para recuperar seu ovo quando uma cegonha desastrada o troca pelo de um gavião.
+lançamento: 01/10/2026
+atores: Hannah Buttel, Hannah Buttel, Helena Taveira Parzewski
+https://youtu.be/rtDEH6ZB8oo?si=tbdlaiYauqYgic1q
+
+
+filme 02
+Cartaz: src/img/top-gun-maverick.png
+sinopse: Depois de mais de 30 anos de serviço como um dos principais aviadores da Marinha, Pete "Maverick" Mitchell está de volta, rompendo os limites como um piloto de testes corajoso. No mundo contemporâneo das guerras tecnológicas, Maverick enfrenta drones e prova que o fator humano ainda é essencial.
+lançamento: 26/05/2022
+atores: Tom Cruise, Miles Teller, Jennifer Connelly
+https://youtu.be/08U3j8Rn_Y0?si=AxRmovswKHGk_4Z1
+
+
+filme 03
+Cartaz: src/img/bad-boys.png
+sinopse: Marcus Burnett agora é um inspetor e Mike Lowrey se encontra numa crise de meia-idade. Mas a dupla tem que se juntar novamente quando um mercenário albanês, cujo irmão foi capturado por eles, promete um bônus de vingança justamente quando eles estão prestes a se aposentar.
+lançamento: 30/01/2020
+atores: Will Smith, Martin Lawrence
+https://youtu.be/jCCGGYvFjlw?si=jh3eD88hgZboz-OS
+
+
+lançamento 01
+Cartaz: src/img/jogos-vorazes.png
+sinopse: Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.
+lançamento: 18/11/2026
+atores: Joseph Zada, Mckenna Grace, Jesse Plemons
+https://youtu.be/weynIFVessU?si=-ohMWUGMz77Gvsm8
