@@ -1,9 +1,9 @@
 ------------------------------------------------------
 Projeto: Catálogo de Filmes
 ------------------------------------------------------
- - Criar o projeto com estruturação json (npm init)
- - Criar um repositório público no GitHub
- - Fazer comits utilizando os verbos corretos
+ - Criar o projeto com estruturação json (npm init) *
+ - Criar um repositório público no GitHub *
+ - Fazer comits utilizando os verbos corretos *
  - Informações públicas sobre os Filme/Séries: 
   https://www.themoviedb.org/
 ------------------------------------------------------
@@ -37,15 +37,15 @@ Conteúdo:
  - Período em Cartaz 
  - Narração da sinópse (Transcrever texto com IA) 
 ------------------------------------------------------
-Separação de arquivos por responsabilidades:
+Separação de arquivos por responsabilidades: *
 ------------------------------------------------------
-SRC --> Pasta 
+SRC --> Pasta *
 
-img--> Cartaz (imagens)
+img--> Cartaz (imagens) *
 
 
-audio --> Audio IA da transcrição (arquivo interno)
-css --> Estilização:
+audio --> Audio IA da transcrição (arquivo interno) *
+css --> Estilização: *
  - Criar variáveis (design system) 
  - Reset do sistema 
  - Estruturar com a quantidade de arquivos necessários
