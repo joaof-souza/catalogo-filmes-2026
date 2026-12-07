@@ -1,13 +1,9 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
+@import './reset.css';
+@import './design-system.css';
 
 body {
-    background-color: #F8FAFC;
-    color: #1E293B;
+    background-color: var(--background-color);
+    color: var(--text-color);
     line-height: 1.5;
     padding: 20px;
 }
@@ -26,10 +22,9 @@ body {
 
 
 .filmes {
-
     overflow-x: auto;
     border-radius: 25px;
-    border: 0.2rem solid #CBD5E1;
+    border: 0.2rem solid var(--border-color);
 }
 
 
@@ -39,7 +34,7 @@ body {
     border-collapse: collapse;
     text-align: center;
 
-    background-color: #FFFFFF;
+    background-color: var(--card-background-color);
 }
 
 
@@ -50,14 +45,14 @@ body {
     padding: 15px;
     text-align: center;
 
-    border-bottom: 0.1rem solid #CBD5E1;
-    color: #516d88;
+    border-bottom: 0.1rem solid var(--border-color);
+    color: var(--header-text-color);
 }
 
 
 .tabela-filmes thead {
-    background-color: #ddebf7;
-    color: #516d88;
+    background-color: var(--header-background-color);
+    color: var(--header-text-color);
 }
 
 
@@ -77,11 +72,11 @@ body {
 }
 
 .tabela-filmes tbody tr:nth-child(even) {
-    background-color: #F8FAFC;
+    background-color: var(--card-background-color-zebrado);
 }
 
 .tabela-filmes tbody tr:hover {
-    background-color: #F1F5F9;
+    background-color: var(--card-background-color-hover);
     transition: background-color 0.2s ease;
 }
 
