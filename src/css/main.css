@@ -26,8 +26,7 @@ body {
 
 
 .filmes {
-    max-width: 1400px;
-    margin: 0 auto;
+
     overflow-x: auto;
     border-radius: 25px;
     border: 0.2rem solid #CBD5E1;
@@ -52,6 +51,7 @@ body {
     text-align: center;
 
     border-bottom: 0.1rem solid #CBD5E1;
+    color: #516d88;
 }
 
 
@@ -96,16 +96,39 @@ body {
 }
 
 
-.tabela-filmes td:nth-child(2){
+.titulo{
     font-size: 1rem;
-    color: #1E293B;
     min-width: 160px;
 }
 
 
-.tabela-filmes td:nth-child(3) {
+.sinopse{
     min-width: 260px;
     max-width: 350px;
-    color: #cccccc;
     font-size: 0.9rem;
+}
+
+
+.trailer iframe{
+    width: 260px;
+    height: 146px;
+    border-radius: 6px;
+    display: block;
+}
+
+
+.atores ul{
+    list-style-type: none;
+    min-width: 150px;
+}
+
+
+.autores li{
+    padding: 2px 0;
+}
+
+
+.audio audio{
+    width: 220px;
+    height: 36px;
 }
