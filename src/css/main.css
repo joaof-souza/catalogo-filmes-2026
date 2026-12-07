@@ -56,7 +56,7 @@ body {
 
 
 .tabela-filmes thead {
-    background-color: #F1F5F9;
+    background-color: #ddebf7;
     color: #516d88;
 }
 
@@ -83,4 +83,29 @@ body {
 .tabela-filmes tbody tr:hover {
     background-color: #F1F5F9;
     transition: background-color 0.2s ease;
+}
+
+
+.tabela-filmes img{
+    width: 10rem;
+
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+    display: block;
+}
+
+
+.tabela-filmes td:nth-child(2){
+    font-size: 1rem;
+    color: #1E293B;
+    min-width: 160px;
+}
+
+
+.tabela-filmes td:nth-child(3) {
+    min-width: 260px;
+    max-width: 350px;
+    color: #cccccc;
+    font-size: 0.9rem;
 }
