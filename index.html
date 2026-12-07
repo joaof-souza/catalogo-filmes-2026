@@ -9,103 +9,117 @@
 </head>
 <body>
     <!-- Cabeçalho -->
-    <header>
-
+    <header class="header">
+        <h1>Catálogo de Filmes 2026</h1>
     </header>
 
     <!-- Conteúdo principal -->
     <main>
-        <table class="tabela-filmes">
-            <caption>Catálogo de filmes</caption>
-
-            <thead>
-                <tr>
-                    <th scope='col'>Cartaz</th>
-                    <th scope='col'>Nome do Filme</th>
-                    <th scope='col'>Sinópse</th>
-                    <th scope='col'>Trailer</th>
-                    <th scope='col'>Atores</th>
-                    <th scope='col'>Data de Lançamento</th>
-                    <th scope='col'>Período em Cartaz</th>
-                    <th scope='col'>Narração da Sinopse</th>
-                </tr>
-            </thead>
-            <tbody>
-
-                <!-- Galinha Pintadinha -->
-                <tr>
-                    <td>
-                        <figure>
-                            <img src="src/img/galinha-pintadinha.png" alt="Cartaz Galinha Pintadinha: O Filme">
-                        </figure>
-                    </td>
-                    <td>Galinha Pintadinha: O Filme</td>
-                    <td>A Galinha Pintadinha precisa se aventurar em território perigoso para recuperar seu ovo quando uma cegonha desastrada o troca pelo de um gavião.</td>
-                    <td>
-                        <figure>
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/rtDEH6ZB8oo?si=V2ajtwP4gbdPOOut" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </figure>
-                    </td>
-                    <td>Hannah Buttel, Hannah Buttel, Helena Taveira Parzewski</td>
-                    <td>01/10/2026</td>
-                    <td>2 semanas</td>
-                    <td>
-                        <figure>
-                            <audio src="src/audio/galinha-pintadinha-sinopse.mp3" controls>Sinópse em áudio do filme Galinha Pintadinha: Filme</audio>
-                        </figure>
-                    </td>
-                </tr>
-
-                <!-- Maverick -->
-                <tr>
-                    <td>
-                        <figure>
-                            <img src="src/img/top-gun-maverick.png" alt="Cartaz Top Gun: Maverick">
-                        </figure>
-                    </td>
-                    <td>Top Gun: Maverick</td>
-                    <td>Depois de mais de 30 anos de serviço como um dos principais aviadores da Marinha, Pete "Maverick" Mitchell está de volta, rompendo os limites como um piloto de testes corajoso. No mundo contemporâneo das guerras tecnológicas, Maverick enfrenta drones e prova que o fator humano ainda é essencial.</td>
-                    <td>
-                        <figure>
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/08U3j8Rn_Y0?si=3ESpN-B5bSdaTs1S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </figure>
-                    </td>
-                    <td>Tom Cruise, Miles Teller, Jennifer Connelly</td>
-                    <td>26/05/2022</td>
-                    <td>2 semanas</td>
-                    <td>
-                        <figure>
-                            <audio src="src/audio/maverick-sinopse.mp3" controls>Sinópse em áudio do filme Top Gun: Maverick</audio>
-                        </figure>
-                    </td>
-                </tr>
-
-                <!-- Bad Boys -->
-                <tr>
-                    <td>
-                        <figure>
-                            <img src="src/img/bad-boys.png" alt="Cartaz Bad Boys Para Sempre">
-                        </figure>
-                    </td>
-                    <td>Bad Boys Para Sempre</td>
-                    <td>Marcus Burnett agora é um inspetor e Mike Lowrey se encontra numa crise de meia-idade. Mas a dupla tem que se juntar novamente quando um mercenário albanês, cujo irmão foi capturado por eles, promete um bônus de vingança justamente quando eles estão prestes a se aposentar.</td>
-                    <td>
-                        <figure>
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/jCCGGYvFjlw?si=jwkiDs6S8W4l7pJc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </figure>
-                    </td>
-                    <td>Will Smith, Martin Lawrence</td>
-                    <td>30/01/2020</td>
-                    <td>2 semanas</td>
-                    <td>
-                        <figure>
-                            <audio src="src/audio/bad-boys-sinopse.mp3" controls>Sinópse em áudio do filme Bad Boys Para Sempre</audio>
-                        </figure>
-                    </td>
-                </tr>
-
-            </tbody>
-        </table>
+        <section class="filmes">
+            <table class="tabela-filmes">
+                <caption>Catálogo de filmes</caption>
+                <thead>
+                    <tr>
+                        <th scope='col'>Cartaz</th>
+                        <th scope='col'>Nome do Filme</th>
+                        <th scope='col'>Sinópse</th>
+                        <th scope='col'>Trailer</th>
+                        <th scope='col'>Atores</th>
+                        <th scope='col'>Data de Lançamento</th>
+                        <th scope='col'>Período em Cartaz</th>
+                        <th scope='col'>Narração da Sinopse</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Galinha Pintadinha -->
+                    <tr>
+                        <td>
+                            <figure>
+                                <img src="src/img/galinha-pintadinha.png" alt="Cartaz Galinha Pintadinha: O Filme">
+                            </figure>
+                        </td>
+                        <td>Galinha Pintadinha: O Filme</td>
+                        <td>A Galinha Pintadinha precisa se aventurar em território perigoso para recuperar seu ovo quando uma cegonha desastrada o troca pelo de um gavião.</td>
+                        <td>
+                            <figure>
+                                <iframe width="560" height="315" src="https://www.youtube.com/embed/rtDEH6ZB8oo?si=V2ajtwP4gbdPOOut" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </figure>
+                        </td>
+                        <td>
+                            <ul>
+                                <li>Hannah Buttel</li>
+                                <li>Hannah Buttel</li>
+                                <li>Helena Taveira Parzewski</li>
+                            </ul>
+                        </td>
+                        <td>01/10/2026</td>
+                        <td>2 semanas</td>
+                        <td>
+                            <figure>
+                                <audio src="src/audio/galinha-pintadinha-sinopse.mp3" controls>Sinópse em áudio do filme Galinha Pintadinha: Filme</audio>
+                            </figure>
+                        </td>
+                    </tr>
+                    <!-- Maverick -->
+                    <tr>
+                        <td>
+                            <figure>
+                                <img src="src/img/top-gun-maverick.png" alt="Cartaz Top Gun: Maverick">
+                            </figure>
+                        </td>
+                        <td>Top Gun: Maverick</td>
+                        <td>Depois de mais de 30 anos de serviço como um dos principais aviadores da Marinha, Pete "Maverick" Mitchell está de volta, rompendo os limites como um piloto de testes corajoso. No mundo contemporâneo das guerras tecnológicas, Maverick enfrenta drones e prova que o fator humano ainda é essencial.</td>
+                        <td>
+                            <figure>
+                                <iframe width="560" height="315" src="https://www.youtube.com/embed/08U3j8Rn_Y0?si=3ESpN-B5bSdaTs1S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </figure>
+                        </td>
+                        <td>
+                            <ul>
+                                <li>Tom Cruise</li>
+                                <li>Miles Teller</li>
+                                <li>Jennifer Connelly</li>
+                            </ul>
+                        </td>
+                        <td>26/05/2022</td>
+                        <td>2 semanas</td>
+                        <td>
+                            <figure>
+                                <audio src="src/audio/maverick-sinopse.mp3" controls>Sinópse em áudio do filme Top Gun: Maverick</audio>
+                            </figure>
+                        </td>
+                    </tr>
+                    <!-- Bad Boys -->
+                    <tr>
+                        <td>
+                            <figure>
+                                <img src="src/img/bad-boys.png" alt="Cartaz Bad Boys Para Sempre">
+                            </figure>
+                        </td>
+                        <td>Bad Boys Para Sempre</td>
+                        <td>Marcus Burnett agora é um inspetor e Mike Lowrey se encontra numa crise de meia-idade. Mas a dupla tem que se juntar novamente quando um mercenário albanês, cujo irmão foi capturado por eles, promete um bônus de vingança justamente quando eles estão prestes a se aposentar.</td>
+                        <td>
+                            <figure>
+                                <iframe width="560" height="315" src="https://www.youtube.com/embed/jCCGGYvFjlw?si=jwkiDs6S8W4l7pJc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </figure>
+                        </td>
+                        <td>
+                            <ul>
+                                <li>Will Smith</li>
+                                <li>Martin Lawrence</li>
+                            </ul>
+                        </td>
+                        <td>30/01/2020</td>
+                        <td>2 semanas</td>
+                        <td>
+                            <figure>
+                                <audio src="src/audio/bad-boys-sinopse.mp3" controls>Sinópse em áudio do filme Bad Boys Para Sempre</audio>
+                            </figure>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
     </main>
 
     <!-- Rodapé -->
